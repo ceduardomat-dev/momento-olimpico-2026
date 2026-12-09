@@ -219,6 +219,25 @@
     }
     .confirmado h2 { font-size: 1.3rem; }
     .confirmado p { margin: 8px 0 0; line-height: 1.5; }
+    /* Resultados */
+    .resultados { margin-top: 24px; }
+    .resultados h2 { margin-bottom: 12px; }
+    .stat {
+      background: #fff8e6;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+    .stat .tag { font-weight: 800; font-size: .72rem; letter-spacing: 1px; text-transform: uppercase; color: #b0145f; }
+    .stat .num { display: block; font-weight: 800; font-size: 3rem; line-height: 1; color: var(--roxo); letter-spacing: -1.5px; margin-top: 6px; }
+    .stat .txt { display: block; font-size: .95rem; line-height: 1.4; margin-top: 6px; }
+    .stat .faixa {
+      display: block; margin-top: 12px;
+      background: var(--roxo); color: #fff;
+      border-radius: 8px; padding: 10px 12px;
+      font-weight: 700; font-size: .88rem; line-height: 1.4;
+    }
+    .fonte { margin: 10px 0 0; font-size: .72rem; color: #7a6f84; }
     footer { text-align: center; font-size: .8rem; color: #7a6f84; margin: 24px 0; }
     @media (max-width: 420px) {
       .capa h1 { font-size: 1.8rem; }
@@ -251,6 +270,26 @@
     <div class="cartao" id="cartao">
       <div class="destaque">
         O <strong>QI Performance</strong> é um centro de excelência acadêmica criado pelo Colégio QI e pelo <strong>Pré-Vestibular Raio X</strong>: professores especialistas, materiais didáticos específicos e estratégias direcionadas aos principais vestibulares do país.
+      </div>
+
+      <div class="bloco resultados">
+        <h2>Resultados que comprovam</h2>
+
+        <div class="stat">
+          <span class="tag">ENEM · As quatro áreas</span>
+          <span class="num">93%</span>
+          <span class="txt">das escolas privadas do município do Rio ficam atrás do QI</span>
+          <span class="faixa">82% dos alunos aprovados em universidades públicas em 2025</span>
+        </div>
+
+        <div class="stat">
+          <span class="tag">UERJ 2027 · QI Tijuca</span>
+          <span class="num">92,3%</span>
+          <span class="txt">de aprovação na Qualificação UERJ</span>
+          <span class="faixa">51,9% dos alunos com conceito A ou B</span>
+        </div>
+
+        <p class="fonte">Fonte do ENEM: microdados INEP, via Painel Pedagógico Raiz Educação.</p>
       </div>
 
       <div class="bloco">
